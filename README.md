@@ -181,4 +181,7 @@ MIT — do whatever you want, just keep the copyright and license.
 
 ## 🔗 GitHub Repo
 **Repository:** https://github.com/<your-username>/<your-repo>
+## 🔗 Conduct
+**Linkedin:** www.linkedin.com/in/karthik-murugan-b1a14724a
+**
 
