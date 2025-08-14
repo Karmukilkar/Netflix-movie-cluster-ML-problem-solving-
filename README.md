@@ -16,7 +16,7 @@
 
 ---
 
-## 🔎 Quick Glance (TL;DR)
+## 🔎 Quick Glance 
 - **Dataset:** `NETFLIX MOVIES AND TV SHOWS CLUSTERING.csv`
 - **Notebook:** `preprocessing_for_Selected features.ipynb`
 - **Goal:** Group similar titles to uncover content patterns for discovery/recs.
@@ -26,7 +26,6 @@
 ---
 
 ## 🗂️ Table of Contents
-- [Setup](#-setup)
 - [Data & Columns](#-data--columns)
 - [Full Pipeline — Step by Step](#-full-pipeline--step-by-step)
 - [Models & Visuals](#-models--visuals)
